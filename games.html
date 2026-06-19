@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Zone — CyberMind SSUET</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">CyberMind 🛡️</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#memory-game">Memory</a></li>
+                <li><a href="#whack-game">Whack-a-Bug</a></li>
+                <li><a href="#typing-game">Typing Test</a></li>
+            </ul>
+            <div class="ssuet-badge">SSUET</div>
+        </div>
+    </nav>
+
+    <section class="games-hero">
+        <h1 class="games-title">Game Zone 🎮 — Defrag Your Brain</h1>
+        <p class="games-subtitle">Take a break. Play. Come back stronger.</p>
+        <div class="game-nav-cards">
+            <a href="#memory-game" class="game-nav-card">
+                <span class="game-nav-icon">🧠</span>
+                <span class="game-nav-label">Memory Match</span>
+            </a>
+            <a href="#whack-game" class="game-nav-card">
+                <span class="game-nav-icon">🐛</span>
+                <span class="game-nav-label">Patch the Bug</span>
+            </a>
+            <a href="#typing-game" class="game-nav-card">
+                <span class="game-nav-icon">⌨️</span>
+                <span class="game-nav-label">Typing Speed</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Memory Card Game -->
+    <section class="game-section" id="memory-game">
+        <div class="container">
+            <h2 class="section-title">Memory Match 🔐</h2>
+            <p class="game-description">Match all the cybersecurity icon pairs to secure the system!</p>
+            <div class="game-stats">
+                <span class="stat">Moves: <strong id="moveCount">0</strong></span>
+                <span class="stat">Pairs: <strong id="pairCount">0</strong>/8</span>
+            </div>
+            <div class="memory-grid" id="memoryGrid"></div>
+            <div class="game-message" id="memoryMessage"></div>
+            <button class="btn btn-primary" id="memoryRestart">Restart Game 🔄</button>
+        </div>
+    </section>
+
+    <!-- Whack-a-Mole Game -->
+    <section class="game-section" id="whack-game">
+        <div class="container">
+            <h2 class="section-title">Patch the Bug 🐛</h2>
+            <p class="game-description">Squash the bugs before they exploit your system! You have 30 seconds.</p>
+            <div class="game-stats">
+                <span class="stat">Score: <strong id="whackScore">0</strong></span>
+                <span class="stat">Time: <strong id="whackTimer">30</strong>s</span>
+            </div>
+            <div class="whack-grid" id="whackGrid">
+                <div class="whack-hole" data-hole="0"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="1"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="2"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="3"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="4"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="5"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="6"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="7"><div class="whack-bug">🐛</div></div>
+                <div class="whack-hole" data-hole="8"><div class="whack-bug">🐛</div></div>
+            </div>
+            <div class="game-message" id="whackMessage"></div>
+            <button class="btn btn-primary" id="whackStart">Start Game 🚀</button>
+        </div>
+    </section>
+
+    <!-- Typing Speed Test -->
+    <section class="game-section" id="typing-game">
+        <div class="container">
+            <h2 class="section-title">Typing Speed Test ⌨️</h2>
+            <p class="game-description">Type the paragraph as fast and accurately as you can!</p>
+            <div class="game-stats">
+                <span class="stat">WPM: <strong id="typingWpm">0</strong></span>
+                <span class="stat">Accuracy: <strong id="typingAccuracy">100</strong>%</span>
+            </div>
+            <div class="typing-display" id="typingDisplay"></div>
+            <textarea class="typing-input" id="typingInput" placeholder="Start typing here..." disabled></textarea>
+            <div class="game-message" id="typingMessage"></div>
+            <button class="btn btn-primary" id="typingStart">Start Test 📝</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-brand">CyberMind — SSUET Wellness Hub</p>
+            <p class="footer-tagline">Protect your network. Protect your mind.</p>
+            <p class="footer-credit">Made with ❤️ for SSUET Cybersecurity Students</p>
+            <p class="footer-year">© <span id="currentYear"></span></p>
+        </div>
+    </footer>
+
+    <script src="memory.js"></script>
+    <script src="whackamole.js"></script>
+    <script src="typing.js"></script>
+    <script>
+        // Hamburger menu
+        document.getElementById('hamburger').addEventListener('click', () => {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+        // Footer year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

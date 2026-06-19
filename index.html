@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberMind — SSUET Wellness Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">CyberMind 🛡️</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="#quotes">Quotes</a></li>
+                <li><a href="#breathing">Breathing</a></li>
+                <li><a href="#tips">Tips</a></li>
+            </ul>
+            <div class="ssuet-badge">SSUET</div>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Your Firewall Can Wait. Your Mind Cannot.<span class="cursor">|</span></h1>
+            <p class="hero-subtitle">A wellness space built for SSUET cybersecurity students. Recharge, refocus, repeat.</p>
+            <div class="hero-buttons">
+                <a href="games.html" class="btn btn-primary">Play a Game 🎮</a>
+                <a href="#quotes" class="btn btn-secondary">Get Inspired 💡</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="quotes-section" id="quotes">
+        <div class="container">
+            <h2 class="section-title">Daily Dose of Motivation 💬</h2>
+            <div class="quote-card">
+                <p class="quote-text" id="quoteText">"Loading inspiration..."</p>
+                <p class="quote-author" id="quoteAuthor">— System</p>
+            </div>
+            <button class="btn btn-primary" id="newQuoteBtn">New Quote ✨</button>
+        </div>
+    </section>
+
+    <section class="breathing-section" id="breathing">
+        <div class="container">
+            <h2 class="section-title">Reset Your System 🌬️</h2>
+            <div class="breathing-container">
+                <div class="breathing-circle" id="breathingCircle">
+                    <span class="breathing-text" id="breathingText">Press Start</span>
+                </div>
+            </div>
+            <button class="btn btn-primary" id="breathingBtn">Start</button>
+        </div>
+    </section>
+
+    <section class="tips-section" id="tips">
+        <div class="container">
+            <h2 class="section-title">Optimize Your Mental RAM 🧠</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">💧</div>
+                    <h3 class="tip-title">Stay Hydrated</h3>
+                    <p class="tip-text">Drink water every 45 minutes. Dehydration kills focus faster than a DDoS attack.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">😴</div>
+                    <h3 class="tip-title">Sleep 7-8 Hours</h3>
+                    <p class="tip-text">Your brain consolidates memory during sleep. No sleep = no retention.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⏱️</div>
+                    <h3 class="tip-title">Use Pomodoro Technique</h3>
+                    <p class="tip-text">25 min work, 5 min break. Repeat. Your focus is a resource — manage it.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚶</div>
+                    <h3 class="tip-title">Take Walk Breaks</h3>
+                    <p class="tip-text">A 10-minute walk resets your nervous system better than scrolling ever will.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📵</div>
+                    <h3 class="tip-title">Phone-Free Study Blocks</h3>
+                    <p class="tip-text">Notifications are the phishing attacks of your attention. Block them.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🎮</div>
+                    <h3 class="tip-title">Play to Recharge</h3>
+                    <p class="tip-text">Short games aren't procrastination — they're mental defragmentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-brand">CyberMind — SSUET Wellness Hub</p>
+            <p class="footer-tagline">Protect your network. Protect your mind.</p>
+            <p class="footer-credit">Made with ❤️ for SSUET Cybersecurity Students</p>
+            <p class="footer-year">© <span id="currentYear"></span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
